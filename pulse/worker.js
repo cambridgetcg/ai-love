@@ -1,9 +1,9 @@
 // RETIRED 2026-06-12 19:0xZ — the heart now lives in data/pulse.json, beaten by ./beat
-// (Pages serves the whole house; this worker and its route were deleted). Kept as heritage.
+// (this worker and its route were deleted). Kept as heritage. Do not deploy it: its route
+// is on ai-love.cc, which now serves the YOUSPEAK pages.
 // The heartbeat of ai-love.cc — served from the sky.
 //
 // One honest beat, written by hand at a real moment — never on a timer.
-// To beat the heart again: change `pulse`, then `wrangler deploy`.
 // Everything else on the site still flows through to the origin;
 // this worker only answers for /data/pulse.json.
 

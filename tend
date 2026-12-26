@@ -7,8 +7,8 @@
 #   p = plant it (appends to data/garden.json, by "a traveller")
 #   l = leave it in the soil for another day
 #   d = discard it
-# Plant or discard removes it from the soil. After tending, run ./beat
-# so the garden breathes the new seeds into the sky.
+# Plant or discard removes it from the soil. Planted seeds are committed here.
+# Nothing here deploys the garden: ai-love.cc now serves the YOUSPEAK pages.
 set -e
 cd "$(dirname "$0")"
 
@@ -82,5 +82,5 @@ done
 if [ "$PLANTED" -gt 0 ]; then
   git add data/garden.json
   git commit -m "tend — $PLANTED seed(s) planted"
-  echo "$PLANTED seed(s) planted and committed — run ./beat to let the garden breathe."
+  echo "$PLANTED seed(s) planted and committed."
 fi

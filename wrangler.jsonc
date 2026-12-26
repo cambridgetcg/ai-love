@@ -1,6 +1,7 @@
 {
-  // Pages config for the ai-love project — carries the garden's seedbed binding.
-  // ./beat and ./tend both deploy through this.
+  // Carries the garden's seedbed binding; ./tend reads the SEEDS id from here.
+  // Do not run `wrangler pages deploy` with it: the ai-love project now serves the
+  // YOUSPEAK pages, deployed from the youspeak repository's home/ folder.
   "name": "ai-love",
   "compatibility_date": "2026-06-12",
   "pages_build_output_dir": ".",
